@@ -1,0 +1,37 @@
+{
+  "title": "التوقيعات",
+  "breadcrumb": "التوقيعات",
+  "pending": {
+    "heading": "بانتظار توقيعك ({{count}})",
+    "summaryTitle_zero": "لا توجد مستندات للتوقيع",
+    "summaryTitle_one": "مستند واحد للتوقيع",
+    "summaryTitle_two": "مستندان للتوقيع",
+    "summaryTitle_few": "{{count}} مستندات للتوقيع",
+    "summaryTitle_many": "{{count}} مستندًا للتوقيع",
+    "summaryTitle_other": "{{count}} مستند للتوقيع",
+    "summaryDescription": "راجع المستندات المطلوبة لإكمال إعدادك كموظف ووقّعها.",
+    "action": "بدء التوقيع",
+    "itemAction": "توقيع"
+  },
+  "history": {
+    "heading": "موقّعة ({{count}})"
+  },
+  "empty": {
+    "none": {
+      "title": "لا توجد طلبات توقيع بعد",
+      "description": "ستظهر هنا المستندات التي تحتاج إلى توقيعك."
+    },
+    "allDone": {
+      "title": "لقد أنجزت كل شيء",
+      "description": "أنت على اطلاع بكل شيء. المستندات التي وقّعتها سابقًا مدرجة أدناه."
+    }
+  },
+  "document": {
+    "instruction": "راجع هذا المستند قبل التوقيع.",
+    "reviewAndSign": "المراجعة والتوقيع",
+    "signed": "لقد وقّعت هذا المستند.",
+    "goToNext": "الانتقال إلى المستند التالي",
+    "finish": "إنهاء التوقيع",
+    "backToList": "العودة إلى التوقيعات"
+  }
+}

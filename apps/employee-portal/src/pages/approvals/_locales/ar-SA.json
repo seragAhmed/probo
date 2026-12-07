@@ -1,0 +1,42 @@
+{
+  "title": "الموافقات",
+  "breadcrumb": "الموافقات",
+  "pending": {
+    "heading": "بانتظار موافقتك ({{count}})",
+    "summaryTitle_zero": "لا توجد مستندات للموافقة",
+    "summaryTitle_one": "مستند واحد للموافقة",
+    "summaryTitle_two": "مستندان للموافقة",
+    "summaryTitle_few": "{{count}} مستندات للموافقة",
+    "summaryTitle_many": "{{count}} مستندًا للموافقة",
+    "summaryTitle_other": "{{count}} مستند للموافقة",
+    "summaryDescription": "راجع المستندات المطلوبة لإكمال إعدادك كموظف ووافق عليها.",
+    "action": "بدء الموافقة",
+    "itemAction": "موافقة"
+  },
+  "history": {
+    "heading": "تمت مراجعتها ({{count}})",
+    "statusApproved": "تمت الموافقة",
+    "statusRejected": "مرفوض"
+  },
+  "empty": {
+    "none": {
+      "title": "لا توجد طلبات موافقة بعد",
+      "description": "ستظهر هنا المستندات التي تحتاج إلى موافقتك."
+    },
+    "allDone": {
+      "title": "لقد أنجزت كل شيء",
+      "description": "أنت على اطلاع بكل شيء. المستندات التي راجعتها مدرجة أدناه."
+    }
+  },
+  "document": {
+    "instruction": "راجع هذا المستند، ثم وافق عليه أو ارفضه.",
+    "reviewAndApprove": "المراجعة والموافقة",
+    "reject": "رفض",
+    "approved": "لقد وافقت على هذا المستند.",
+    "rejected": "لقد رفضت هذا المستند.",
+    "voided": "لم تعد هذه الموافقة مطلوبة.",
+    "goToNext": "الانتقال إلى المستند التالي",
+    "finish": "إنهاء الموافقات",
+    "backToList": "العودة إلى الموافقات"
+  }
+}

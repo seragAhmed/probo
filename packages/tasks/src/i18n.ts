@@ -21,6 +21,7 @@
 export const TASKS_NAMESPACE = "@probo/tasks";
 
 const catalogs = {
+  "ar-SA": () => import("./_locales/ar-SA.json"),
   "en-US": () => import("./_locales/en-US.json"),
   "es-ES": () => import("./_locales/es-ES.json"),
   "fr-FR": () => import("./_locales/fr-FR.json"),

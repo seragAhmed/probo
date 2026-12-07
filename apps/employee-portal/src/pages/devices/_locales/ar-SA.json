@@ -1,0 +1,134 @@
+{
+  "title": "تسجيل هذا الجهاز",
+  "breadcrumb": "الأجهزة",
+  "registerBreadcrumb": "تسجيل",
+  "addManuallyBreadcrumb": "إضافة يدويًا",
+  "list": {
+    "title": "الأجهزة",
+    "register": "تسجيل جهاز جديد",
+    "addManually": "إضافة يدويًا",
+    "lastActive": "آخر نشاط",
+    "never": "مطلقًا",
+    "justNow": "الآن",
+    "pendingHostname": "قيد الانتظار",
+    "connected": "متصل",
+    "disconnected": "غير متصل",
+    "columns": {
+      "hostname": "الجهاز",
+      "details": "التفاصيل"
+    },
+    "platforms": {
+      "DARWIN": "macOS",
+      "WINDOWS": "Windows",
+      "LINUX": "Linux",
+      "FREEBSD": "FreeBSD"
+    }
+  },
+  "empty": {
+    "title": "لا توجد أجهزة بعد",
+    "description": "سجّل جهازًا لربطه بمؤسستك ومراقبة حالته الأمنية.",
+    "register": "تسجيل جهاز",
+    "addManually": "إضافة يدويًا"
+  },
+  "unavailable": {
+    "title": "التسجيل غير متاح",
+    "description": "ليست لديك صلاحية لتسجيل الأجهزة في هذه المؤسسة.",
+    "home": "العودة إلى الرئيسية"
+  },
+  "steps": {
+    "review": {
+      "title": "مراجعة معلومات الجهاز",
+      "description": "اطّلع على ما سيحفظه Probo Agent."
+    },
+    "download": {
+      "title": "تنزيل الوكيل",
+      "description": "ثبّت وكيل سطح المكتب"
+    },
+    "enroll": {
+      "title": "فتح Probo Agent",
+      "description": "أكمل تسجيل هذا الجهاز."
+    }
+  },
+  "review": {
+    "title": "مراجعة البيانات التي يتم جمعها",
+    "description": "يجمع Probo بيانات الجهاز الوصفية التالية لأغراض الجرد وتقارير الوضع الأمني.",
+    "understand": "فهمت",
+    "thisDevice": {
+      "title": "هذا الجهاز",
+      "hostname": "اسم المضيف",
+      "platform": "المنصة",
+      "osVersion": "إصدار نظام التشغيل"
+    },
+    "identity": {
+      "title": "هوية الجهاز",
+      "hardwareUuid": "معرّف UUID للعتاد",
+      "hostname": "اسم المضيف",
+      "serialNumber": "الرقم التسلسلي، عند توفره"
+    },
+    "system": {
+      "title": "تفاصيل النظام",
+      "platform": "المنصة",
+      "osVersion": "إصدار نظام التشغيل",
+      "agentVersion": "إصدار Probo Agent"
+    },
+    "activity": {
+      "title": "مؤشرات النشاط",
+      "enrollmentTime": "وقت التسجيل",
+      "heartbeats": "نبضات الوكيل",
+      "posture": "نتائج فحص الوضع الأمني"
+    }
+  },
+  "download": {
+    "title": "تنزيل Probo Agent",
+    "description": "ثبّت التطبيق لتأمين هذا الجهاز وربطه بمؤسستك.",
+    "featured": "Probo Agent لنظام macOS",
+    "continue": "متابعة",
+    "download": "تنزيل",
+    "downloadNamed": "تنزيل {{title}}",
+    "macosIntel": {
+      "title": "macOS Intel",
+      "meta": "macOS 13.0+"
+    },
+    "windows": {
+      "title": "Windows",
+      "meta": "Windows 11+"
+    }
+  },
+  "enroll": {
+    "title": "المتابعة في التطبيق",
+    "description": "افتح Probo Agent لإكمال تسجيل هذا الجهاز.",
+    "open": "فتح Probo Agent",
+    "preparing": "جارٍ التحضير…",
+    "waiting": "بانتظار أول اتصال من الوكيل…",
+    "timedOut": "لم يصلنا أي اتصال من الوكيل بعد. تأكد من تثبيت وكيل سطح المكتب وتشغيله، ثم حاول مرة أخرى.",
+    "failed": "تعذّر بدء التسجيل. حاول مرة أخرى.",
+    "tryAgain": "حاول مرة أخرى",
+    "enrolled": "تم تسجيل هذا الجهاز.",
+    "enrolledWithHostname": "تم تسجيل {{hostname}}.",
+    "home": "العودة إلى الرئيسية"
+  },
+  "addManually": {
+    "title": "التسجيل اليدوي",
+    "creating": "جارٍ إنشاء الجهاز…",
+    "failed": "تعذّر إنشاء رمز التسجيل. حاول مرة أخرى.",
+    "created": "تم إنشاء الجهاز. انسخ رمز التسجيل الآن، فلن يُعرض مرة أخرى.",
+    "done": "تم",
+    "retry": "حاول مرة أخرى",
+    "back": "العودة إلى الأجهزة",
+    "copy": "نسخ",
+    "copied": "تم النسخ",
+    "copyFailed": "فشل النسخ إلى الحافظة",
+    "token": {
+      "title": "تم إنشاء رمز التسجيل",
+      "description": "شارك رمز التسجيل هذا مع مالك الجهاز فقط عبر قناة آمنة. يمكن استخدامه مرة واحدة، وتنتهي صلاحيته بعد سبعة أيام.",
+      "releaseListHint": "تصفّح <link>إصدارات probo-agent على GitHub</link> (الوسوم probo-agent/v*)، ثم اختر الأرشيف المناسب لنظام التشغيل والمعمارية لديك (مثل probo-agent_Darwin_arm64.tar.gz أو probo-agent_Linux_x86_64.tar.gz أو probo-agent_Windows_x86_64.zip). استبدل vX.Y.Z وOS وARCH في أمر التنزيل بالقيم الخاصة بالملف الذي اخترته.",
+      "tabUnix": "macOS / Linux",
+      "tabWindows": "Windows",
+      "installUnix": "التثبيت على macOS أو Linux (شغّله من واجهة أوامر بصلاحيات sudo)",
+      "installWindows": "التثبيت على Windows (شغّله من جلسة PowerShell بصلاحيات المسؤول)",
+      "downloadStep": "تنزيل الملف التنفيذي ووضعه في مكانه",
+      "enrollStep": "إعداد الجهاز وتشغيل الوكيل",
+      "securityNotice": "يُمرَّر الرمز كوسيط في سطر الأوامر (وليس عبر تمرير curl إلى الصدفة أو متغيرات بيئة sudo). بعد التثبيت، يحدّث الوكيل نفسه تلقائيًا من GitHub Releases مع التحقق من توقيع cosign."
+    }
+  }
+}

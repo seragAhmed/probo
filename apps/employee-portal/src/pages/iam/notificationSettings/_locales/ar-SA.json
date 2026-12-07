@@ -1,0 +1,44 @@
+{
+  "title": "إعدادات الإشعارات",
+  "breadcrumb": "إعدادات الإشعارات",
+  "email": {
+    "heading": "البريد الإلكتروني",
+    "description": "اختر متى ترسل إليك هذه المؤسسة رسائل بريد إلكتروني."
+  },
+  "types": {
+    "DOCUMENT_SIGNATURE_REQUESTED": {
+      "label": "طلبات توقيع المستندات",
+      "description": "عندما يحتاج مستند إلى توقيعك."
+    },
+    "DOCUMENT_APPROVAL_REQUESTED": {
+      "label": "طلبات الموافقة على المستندات",
+      "description": "عندما يحتاج مستند إلى موافقتك."
+    },
+    "TASK_ASSIGNED": {
+      "label": "إسناد المهام",
+      "description": "عندما تُسند إليك مهمة."
+    },
+    "TASK_MENTIONED": {
+      "label": "الإشارات في المهام",
+      "description": "عندما تتم الإشارة إليك في مهمة."
+    }
+  },
+  "emailOptions": {
+    "NONE": {
+      "label": "بلا",
+      "description": "بلا رسائل بريد إلكتروني."
+    },
+    "EACH": {
+      "label": "لكل عنصر",
+      "description": "رسالة واحدة لكل عنصر جديد."
+    },
+    "REMINDERS": {
+      "label": "تذكيرات",
+      "description": "ما يصل إلى أربع رسائل مجمّعة."
+    },
+    "WEEKLY": {
+      "label": "أسبوعيًا",
+      "description": "رسالة واحدة يوم الاثنين بالعناصر المفتوحة."
+    }
+  }
+}

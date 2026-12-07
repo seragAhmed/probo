@@ -29,6 +29,15 @@ import { resolveLanguage, SUPPORTED_LANGUAGES } from "./resolveLanguage";
 // react-i18next's hooks read from, so no I18nextProvider is required.
 const i18n = createInstance();
 
+// Keep <html lang dir> in step with the active language, so Arabic is laid
+// out right to left.
+function syncDocumentLanguage(language: string) {
+  document.documentElement.lang = language;
+  document.documentElement.dir = i18n.dir(language);
+}
+
+i18n.on("languageChanged", syncDocumentLanguage);
+
 void i18n
   .use(globBackend)
   .use(initReactI18next)

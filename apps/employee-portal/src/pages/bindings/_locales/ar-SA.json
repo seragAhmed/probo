@@ -1,0 +1,57 @@
+{
+  "bind": {
+    "title": "ربط Slack بـ Probo",
+    "description": "اربط حساب Slack هذا بهويتك في Probo ليتمكن Probot من مساعدتك.",
+    "breadcrumb": "ربط",
+    "fields": {
+      "tenant": "مساحة العمل",
+      "account": "الحساب"
+    },
+    "actions": {
+      "confirm": "ربط حساب Slack"
+    },
+    "messages": {
+      "linked": "تم ربط حسابك في Slack بـ Probo."
+    },
+    "missingToken": {
+      "title": "لا يوجد رابط تأكيد",
+      "description": "شغّل الأمر /probot login في Slack للحصول على رابط تأكيد خاص."
+    },
+    "errors": {
+      "linkFailed": "فشل الربط",
+      "invalidOrExpiredTokenTitle": "انتهت صلاحية هذا الرابط",
+      "invalidOrExpiredToken": "اطلب من البوت رابط تأكيد خاصًا جديدًا."
+    }
+  },
+  "list": {
+    "title": "Slack",
+    "breadcrumb": "Slack",
+    "description": "اربط حسابك في Slack ليتمكن Probot من مساعدتك في هذه المؤسسة.",
+    "connectedDescription": "{{account}} · {{workspace}}",
+    "providers": {
+      "slack": "Slack"
+    },
+    "columns": {
+      "account": "الحساب",
+      "action": "الإجراء"
+    },
+    "actions": {
+      "unlink": "إلغاء الربط",
+      "cancel": "إلغاء"
+    },
+    "empty": {
+      "title": "لا يوجد حساب Slack مرتبط",
+      "description": "شغّل الأمر <cmd>/probot login</cmd> في Slack للحصول على رابط تأكيد خاص."
+    },
+    "messages": {
+      "unlinked": "تم إلغاء ربط حساب Slack."
+    },
+    "errors": {
+      "unlinkFailed": "تعذّر إلغاء ربط هذا الحساب."
+    },
+    "confirmations": {
+      "unlinkTitle": "إلغاء ربط حساب Slack",
+      "unlink": "هل تريد إلغاء ربط حساب Slack هذا؟ لن يتمكن Probot من مساعدتك حتى تربطه مرة أخرى."
+    }
+  }
+}

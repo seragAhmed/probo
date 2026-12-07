@@ -1,0 +1,306 @@
+{
+  "notifications": {
+    "label": "الإشعارات",
+    "unread": "غير المقروءة: {{count}}",
+    "empty": "لا توجد إشعارات",
+    "documentSignatureRequested": "{{title}} جاهز لتوقيعك",
+    "documentApprovalRequested": "{{title}} بانتظار موافقتك",
+    "taskAssigned": "أُسندت إليك المهمة {{title}}",
+    "taskMentioned": "تمت الإشارة إليك في {{title}}",
+    "settings": "إعدادات الإشعارات",
+    "markAllRead": "تعليم الكل كمقروء"
+  },
+  "size": {
+    "B": "بايت",
+    "KB": "ك.ب",
+    "MB": "م.ب",
+    "GB": "غ.ب",
+    "TB": "ت.ب"
+  },
+  "ui": {
+    "richEditor": {
+      "file": "ملف",
+      "imageUnavailable": "الصورة غير متاحة",
+      "resizeImage": "تغيير حجم الصورة",
+      "enlargeImage": "تكبير الصورة",
+      "enlargeImageNamed": "تكبير {{name}}",
+      "closeImage": "إغلاق الصورة",
+      "uploading": "جارٍ رفع {{fileName}}…",
+      "uploadFailed": "فشل الرفع",
+      "couldNotUpload": "تعذّر رفع {{fileName}}",
+      "tooLarge": "حجم {{fileName}} كبير جدًا",
+      "unsupported": "{{fileName}} ليس ملفًا مدعومًا",
+      "attachFiles": "إرفاق ملفات",
+      "mentionMembers": "الإشارة إلى عضو",
+      "mentionLoading": "جارٍ البحث…",
+      "mentionNoResults": "لم يتم العثور على أعضاء",
+      "slashNoResults": "لا توجد نتائج",
+      "toolbar": {
+        "blocks": {
+          "paragraph": "نص",
+          "heading1": "عنوان 1",
+          "heading2": "عنوان 2",
+          "heading3": "عنوان 3",
+          "heading4": "عنوان 4",
+          "bulletList": "قائمة نقطية",
+          "orderedList": "قائمة مرقّمة",
+          "taskList": "قائمة مهام",
+          "codeBlock": "كتلة تعليمات برمجية",
+          "blockquote": "اقتباس"
+        },
+        "openLink": "فتح الرابط في علامة تبويب جديدة",
+        "removeLink": "إزالة الرابط",
+        "inserts": {
+          "mermaid": "مخطط Mermaid",
+          "divider": "فاصل",
+          "table": "جدول",
+          "image": "صورة",
+          "file": "ملف"
+        }
+      }
+    }
+  },
+  "topBar": {
+    "tagline": "بوابة الموظفين"
+  },
+  "consoleFooter": {
+    "proboConsole": "وحدة تحكم Probo"
+  },
+  "userMenu": {
+    "notifications": "الإشعارات",
+    "oauthTokens": "رموز OAuth",
+    "switchToDarkMode": "التبديل إلى الوضع الداكن",
+    "switchToLightMode": "التبديل إلى الوضع الفاتح",
+    "help": "المساعدة",
+    "signOut": "تسجيل الخروج",
+    "signOutFailed": "تعذّر تسجيل الخروج"
+  },
+  "editAvatar": {
+    "title": "صورة الملف الشخصي",
+    "description": "ارفع صورة عامة.",
+    "messages": {
+      "updated": "تم تحديث صورة الملف الشخصي.",
+      "removed": "تمت إزالة صورة الملف الشخصي."
+    },
+    "errors": {
+      "update": "فشل تحديث صورة الملف الشخصي",
+      "remove": "فشلت إزالة صورة الملف الشخصي",
+      "invalidFile": "استخدم صورة JPEG أو PNG لا يتجاوز حجمها 5 ميغابايت."
+    },
+    "actions": {
+      "upload": "رفع صورة",
+      "replace": "استبدال الصورة",
+      "remove": "إزالة الصورة",
+      "close": "إغلاق",
+      "change": "تغيير صورة الملف الشخصي"
+    }
+  },
+  "organizationsPage": {
+    "title": "مؤسساتك",
+    "searchPlaceholder": "البحث في المؤسسات",
+    "empty": "ليس لديك حق الوصول إلى أي بوابة موظفين بعد.",
+    "emptySearch": "لا توجد مؤسسات مطابقة لهذا البحث.",
+    "status": {
+      "authenticated": "تمت المصادقة",
+      "sessionExpired": "انتهت الجلسة",
+      "authenticationRequired": "المصادقة مطلوبة"
+    },
+    "actions": {
+      "open": "فتح",
+      "continue": "متابعة"
+    }
+  },
+  "breadcrumb": {
+    "nav": "مسار التنقل"
+  },
+  "homePage": {
+    "breadcrumb": "الرئيسية",
+    "welcome": "مرحبًا {{name}}.",
+    "welcomeFallback": "مرحبًا.",
+    "getStarted": {
+      "title": "البدء",
+      "description": "أكمل الخطوات المطلوبة لإنهاء إعداد بوابة الموظفين الخاصة بك.",
+      "signatures": {
+        "count_zero": "لا توجد مستندات للتوقيع",
+        "count_one": "مستند واحد للتوقيع",
+        "count_two": "مستندان للتوقيع",
+        "count_few": "{{count}} مستندات للتوقيع",
+        "count_many": "{{count}} مستندًا للتوقيع",
+        "count_other": "{{count}} مستند للتوقيع",
+        "description": "راجع المستند المُسند إليك ووقّعه.",
+        "action": "توقيع"
+      },
+      "approvals": {
+        "count_zero": "لا توجد مستندات للموافقة",
+        "count_one": "مستند واحد للموافقة",
+        "count_two": "مستندان للموافقة",
+        "count_few": "{{count}} مستندات للموافقة",
+        "count_many": "{{count}} مستندًا للموافقة",
+        "count_other": "{{count}} مستند للموافقة",
+        "description": "راجع المستند المُسند إليك ووافق عليه.",
+        "action": "موافقة"
+      }
+    },
+    "dashboard": {
+      "view": "عرض",
+      "allDone": "لقد أنجزت كل شيء",
+      "documents": {
+        "title": "المستندات",
+        "description": "وقّع المستندات المُسندة إليك ووافق عليها.",
+        "empty": "لا يوجد ما تراجعه بعد",
+        "pendingCount_zero": "لا توجد مراجعات معلّقة",
+        "pendingCount_one": "مراجعة واحدة معلّقة",
+        "pendingCount_two": "مراجعتان معلّقتان",
+        "pendingCount_few": "{{count}} مراجعات معلّقة",
+        "pendingCount_many": "{{count}} مراجعة معلّقة",
+        "pendingCount_other": "{{count}} مراجعة معلّقة",
+        "action": "مراجعة المستندات"
+      },
+      "tasks": {
+        "title": "مهامي",
+        "description": "راجع المهام المُسندة إليك وأنجزها.",
+        "empty": "لا يوجد ما تنجزه بعد",
+        "pendingCount_zero": "لا توجد مهام للإنجاز",
+        "pendingCount_one": "مهمة واحدة للإنجاز",
+        "pendingCount_two": "مهمتان للإنجاز",
+        "pendingCount_few": "{{count}} مهام للإنجاز",
+        "pendingCount_many": "{{count}} مهمة للإنجاز",
+        "pendingCount_other": "{{count}} مهمة للإنجاز",
+        "action": "الانتقال إلى المهام"
+      },
+      "signatures": {
+        "title": "التوقيعات",
+        "description": "وقّع المستندات المُسندة إليك.",
+        "empty": "لا يوجد ما توقّعه بعد",
+        "pendingCount_zero": "لا توجد مستندات للتوقيع",
+        "pendingCount_one": "مستند واحد للتوقيع",
+        "pendingCount_two": "مستندان للتوقيع",
+        "pendingCount_few": "{{count}} مستندات للتوقيع",
+        "pendingCount_many": "{{count}} مستندًا للتوقيع",
+        "pendingCount_other": "{{count}} مستند للتوقيع",
+        "action": "بدء التوقيع"
+      },
+      "approvals": {
+        "title": "الموافقات",
+        "description": "راجع المستندات التي تنتظر الموافقة.",
+        "empty": "لا يوجد ما توافق عليه بعد",
+        "pendingCount_zero": "لا توجد مستندات للموافقة",
+        "pendingCount_one": "مستند واحد للموافقة",
+        "pendingCount_two": "مستندان للموافقة",
+        "pendingCount_few": "{{count}} مستندات للموافقة",
+        "pendingCount_many": "{{count}} مستندًا للموافقة",
+        "pendingCount_other": "{{count}} مستند للموافقة",
+        "action": "بدء الموافقة"
+      },
+      "devices": {
+        "title": "الأجهزة",
+        "description": "أدِر أجهزة العمل الخاصة بك.",
+        "connected": "الجهاز متصل",
+        "action": "تسجيل جهاز"
+      },
+      "slack": {
+        "title": "Slack",
+        "description": "اربط حسابك في Slack ليتمكن Probot من مساعدتك.",
+        "connected": "Slack متصل",
+        "hint": "شغّل الأمر <cmd>/probot login</cmd> في Slack"
+      }
+    }
+  },
+  "common": {
+    "error": "حدث خطأ ما"
+  },
+  "pagination": {
+    "previous": "السابق",
+    "next": "التالي"
+  },
+  "queue": {
+    "previous": "المستند السابق",
+    "next": "المستند التالي",
+    "close": "إغلاق",
+    "progressSignatures": "المستند {{current}} من {{total}} للتوقيع",
+    "progressApprovals": "المستند {{current}} من {{total}} للموافقة",
+    "empty": "لم تتبقَّ مستندات في قائمة الانتظار هذه"
+  },
+  "viewer": {
+    "pageOf": "الصفحة {{current}} من {{total}}",
+    "previousPage": "الصفحة السابقة",
+    "nextPage": "الصفحة التالية",
+    "zoomIn": "تكبير",
+    "zoomOut": "تصغير",
+    "download": "تنزيل PDF"
+  },
+  "documents": {
+    "lastUpdated": "آخر تحديث",
+    "columns": {
+      "title": "العنوان",
+      "classification": "التصنيف",
+      "type": "النوع",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "types": {
+      "other": "أخرى",
+      "governance": "الحوكمة",
+      "policy": "سياسة",
+      "procedure": "إجراء",
+      "plan": "خطة",
+      "register": "سجل",
+      "record": "قيد",
+      "report": "تقرير",
+      "template": "قالب",
+      "statement_of_applicability": "بيان قابلية التطبيق"
+    },
+    "classifications": {
+      "public": "عام",
+      "internal": "داخلي",
+      "confidential": "سري",
+      "secret": "سري للغاية"
+    },
+    "versions": {
+      "heading": "سجل الإصدارات",
+      "count_zero": "لا توجد إصدارات",
+      "count_one": "إصدار واحد",
+      "count_two": "إصداران",
+      "count_few": "{{count}} إصدارات",
+      "count_many": "{{count}} إصدارًا",
+      "count_other": "{{count}} إصدار",
+      "label": "v{{major}}.{{minor}}",
+      "current": "الحالي",
+      "select": "عرض الإصدار {{major}}.{{minor}}",
+      "status": {
+        "inReview": "قيد المراجعة",
+        "approved": "تمت الموافقة",
+        "rejected": "مرفوض",
+        "voided": "ملغى",
+        "signed": "موقّع"
+      }
+    }
+  },
+  "errors": {
+    "notFound": {
+      "title": "الصفحة غير موجودة",
+      "description": "الصفحة التي تبحث عنها غير موجودة أو ربما تم نقلها."
+    },
+    "forbidden": {
+      "title": "تم رفض الوصول",
+      "description": "ليست لديك صلاحية لعرض هذه الصفحة. عُد إلى مؤسساتك، أو تواصل مع الدعم إذا كنت تعتقد أن هذا خطأ."
+    },
+    "serverError": {
+      "title": "حدث خطأ ما",
+      "description": "حدث خطأ من جانبنا. حاول مرة أخرى، أو تواصل مع الدعم إذا استمرت المشكلة."
+    },
+    "generic": {
+      "title": "تعذّر تحميل الصفحة",
+      "description": "لم نتمكن من تحميل هذه الصفحة. حاول مرة أخرى، أو تواصل مع الدعم إذا استمرت المشكلة."
+    },
+    "actions": {
+      "tryAgain": "حاول مرة أخرى",
+      "backToOrganizations": "العودة إلى المؤسسات",
+      "contactSupport": "التواصل مع الدعم"
+    },
+    "inline": {
+      "message": "تعذّر تحميل المحتوى",
+      "retry": "إعادة المحاولة"
+    }
+  }
+}

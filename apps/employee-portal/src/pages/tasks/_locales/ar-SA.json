@@ -1,0 +1,40 @@
+{
+  "title": "مهامي",
+  "breadcrumb": "مهامي",
+  "delete": {
+    "title": "حذف المهمة",
+    "description": "هل تريد بالتأكيد حذف هذه المهمة؟",
+    "confirm": "حذف",
+    "cancel": "إلغاء",
+    "deleted": "تم حذف المهمة.",
+    "error": "فشل حذف المهمة"
+  },
+  "details": {
+    "notFound": "المهمة غير موجودة",
+    "description": "الوصف",
+    "descriptionPlaceholder": "اكتب وصفًا…",
+    "noDescription": "لا يوجد وصف",
+    "commentPlaceholder": "اكتب تعليقًا…",
+    "send": "إرسال",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "editComment": "تعديل التعليق",
+    "deleteComment": "حذف التعليق",
+    "deleteCommentTitle": "حذف التعليق",
+    "deleteCommentDescription": "هل تريد بالتأكيد حذف هذا التعليق؟",
+    "commentRequired": "أدخل تعليقًا",
+    "commentTooLong": "يجب ألا يتجاوز التعليق {{max}} حرفًا",
+    "commentContentError": "تعذّر عرض هذا التعليق",
+    "commentCreated": "تمت إضافة التعليق.",
+    "commentUpdated": "تم تحديث التعليق.",
+    "commentDeleted": "تم حذف التعليق.",
+    "commentCreateError": "فشلت إضافة التعليق",
+    "commentUpdateError": "فشل تحديث التعليق",
+    "commentDeleteError": "فشل حذف التعليق",
+    "justNow": "الآن",
+    "commented": "<name>{{name}}</name> <time>{{time}}</time>",
+    "showMore": "عرض المزيد",
+    "actorFallback": "شخص ما",
+    "activityEmpty": "لا يوجد نشاط بعد"
+  }
+}

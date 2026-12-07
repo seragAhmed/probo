@@ -1,0 +1,211 @@
+{
+  "states": {
+    "backlog": "قائمة الانتظار",
+    "todo": "للتنفيذ",
+    "inProgress": "قيد التنفيذ",
+    "done": "مكتملة",
+    "canceled": "ملغاة",
+    "duplicate": "مكررة"
+  },
+  "priorities": {
+    "urgent": "عاجلة",
+    "high": "عالية",
+    "medium": "متوسطة",
+    "low": "منخفضة"
+  },
+  "empty": "لا توجد مهام",
+  "emptyValue": "—",
+  "doesNotRepeat": "لا تتكرر",
+  "noResults": "لا توجد مهام مطابقة لعوامل التصفية",
+  "searchPlaceholder": "البحث في المهام",
+  "filters": {
+    "status": "الحالة",
+    "allStatuses": "كل الحالات",
+    "dueDate": "تاريخ الاستحقاق",
+    "anyDueDate": "أي تاريخ استحقاق",
+    "due": {
+      "overdue": "متأخرة",
+      "1d": "خلال يوم واحد",
+      "3d": "خلال 3 أيام",
+      "1w": "خلال أسبوع واحد",
+      "1m": "خلال شهر واحد",
+      "3m": "خلال 3 أشهر",
+      "none": "بلا تاريخ استحقاق"
+    }
+  },
+  "unassigned": "غير مُسندة",
+  "placeholders": {
+    "state": "تعيين الحالة",
+    "priority": "تعيين الأولوية",
+    "assignee": "تعيين المسؤول",
+    "timeEstimate": "تعيين التقدير",
+    "deadline": "تعيين الموعد النهائي",
+    "recurrence": "تعيين التكرار"
+  },
+  "properties": {
+    "title": "الخصائص"
+  },
+  "deadlinePicker": {
+    "today": "اليوم",
+    "tomorrow": "غدًا",
+    "endOfWeek": "نهاية الأسبوع",
+    "nextWeek": "الأسبوع القادم",
+    "custom": "مخصص",
+    "none": "بلا"
+  },
+  "durationPicker": {
+    "none": "بلا",
+    "custom": "مخصص",
+    "save": "حفظ",
+    "cancel": "إلغاء"
+  },
+  "fields": {
+    "name": "الاسم",
+    "description": "الوصف",
+    "state": "الحالة",
+    "priority": "الأولوية",
+    "timeEstimate": "الوقت المقدّر",
+    "timeEstimateUnit": "وحدة الوقت المقدّر",
+    "deadline": "الموعد النهائي",
+    "recurrence": "التكرار",
+    "recurrenceUnit": "وحدة التكرار",
+    "createdAt": "تاريخ الإنشاء",
+    "updatedAt": "تاريخ التحديث",
+    "assignee": "المسؤول"
+  },
+  "units": {
+    "S": "ثوانٍ",
+    "M": "دقائق",
+    "H": "ساعات",
+    "D": "أيام",
+    "W": "أسابيع",
+    "MO": "أشهر",
+    "Y": "سنوات"
+  },
+  "actions": {
+    "addEstimate": "إضافة تقدير",
+    "clearEstimate": "مسح التقدير",
+    "addRecurrence": "إضافة فاصل زمني",
+    "clearRecurrence": "مسح الفاصل الزمني",
+    "more": "إجراءات أخرى",
+    "delete": "حذف"
+  },
+  "hints": {
+    "recurrenceNeedsDeadline": "عيّن موعدًا نهائيًا قبل إضافة فاصل زمني للتكرار"
+  },
+  "comments": {
+    "title": "التعليقات",
+    "empty": "لا توجد تعليقات بعد",
+    "placeholder": "اكتب تعليقًا",
+    "submit": "إضافة تعليق",
+    "showMore": "عرض المزيد",
+    "authorFallback": "شخص ما",
+    "unsaved": {
+      "title": "هل تريد المغادرة دون إضافة هذا التعليق؟",
+      "description": "لم تتم إضافة هذا التعليق بعد. ستؤدي مغادرة هذه الصفحة إلى تجاهله.",
+      "stay": "البقاء",
+      "leave": "المغادرة"
+    }
+  },
+  "activity": {
+    "title": "النشاط",
+    "empty": "لا يوجد نشاط بعد",
+    "showMore": "عرض المزيد",
+    "actorFallback": "شخص ما",
+    "sentences": {
+      "created": "أنشأ {{actor}} هذه المهمة",
+      "updated": "حدّث {{actor}} هذه المهمة",
+      "renamed": "غيّر {{actor}} الاسم من {{oldValue}} إلى {{newValue}}",
+      "stateChanged": "غيّر {{actor}} الحالة من {{oldValue}} إلى {{newValue}}",
+      "priorityChanged": "غيّر {{actor}} الأولوية من {{oldValue}} إلى {{newValue}}",
+      "assigned": "أسند {{actor}} المهمة إلى {{newValue}}",
+      "reassigned": "أعاد {{actor}} إسناد المهمة من {{oldValue}} إلى {{newValue}}",
+      "unassigned": "ألغى {{actor}} إسناد المهمة إلى {{oldValue}}",
+      "internalControlLinked": "ربط {{actor}} المهمة بـ {{newValue}}",
+      "internalControlChanged": "نقل {{actor}} المهمة من {{oldValue}} إلى {{newValue}}",
+      "internalControlUnlinked": "ألغى {{actor}} ربط المهمة بـ {{oldValue}}",
+      "deadlineSet": "عيّن {{actor}} الموعد النهائي إلى {{newValue}}",
+      "deadlineChanged": "غيّر {{actor}} الموعد النهائي من {{oldValue}} إلى {{newValue}}",
+      "deadlineRemoved": "أزال {{actor}} الموعد النهائي",
+      "timeEstimateSet": "عيّن {{actor}} الوقت المقدّر إلى {{newValue}}",
+      "timeEstimateChanged": "غيّر {{actor}} الوقت المقدّر من {{oldValue}} إلى {{newValue}}",
+      "timeEstimateRemoved": "أزال {{actor}} الوقت المقدّر"
+    }
+  },
+  "metadata": {
+    "timeEstimate": "الوقت المقدّر",
+    "deadline": "الموعد النهائي"
+  },
+  "recurringBadge": {
+    "tooltip": "تتكرر كل {{interval}}"
+  },
+  "duration": {
+    "seconds_zero": "ثانية",
+    "seconds_one": "ثانية",
+    "seconds_two": "ثانيتان",
+    "seconds_few": "ثوانٍ",
+    "seconds_many": "ثانية",
+    "seconds_other": "ثوانٍ",
+    "minutes_zero": "دقيقة",
+    "minutes_one": "دقيقة",
+    "minutes_two": "دقيقتان",
+    "minutes_few": "دقائق",
+    "minutes_many": "دقيقة",
+    "minutes_other": "دقائق",
+    "hours_zero": "ساعة",
+    "hours_one": "ساعة",
+    "hours_two": "ساعتان",
+    "hours_few": "ساعات",
+    "hours_many": "ساعة",
+    "hours_other": "ساعات",
+    "days_zero": "يوم",
+    "days_one": "يوم",
+    "days_two": "يومان",
+    "days_few": "أيام",
+    "days_many": "يومًا",
+    "days_other": "أيام",
+    "weeks_zero": "أسبوع",
+    "weeks_one": "أسبوع",
+    "weeks_two": "أسبوعان",
+    "weeks_few": "أسابيع",
+    "weeks_many": "أسبوعًا",
+    "weeks_other": "أسابيع",
+    "months_zero": "شهر",
+    "months_one": "شهر",
+    "months_two": "شهران",
+    "months_few": "أشهر",
+    "months_many": "شهرًا",
+    "months_other": "أشهر",
+    "years_zero": "سنة",
+    "years_one": "سنة",
+    "years_two": "سنتان",
+    "years_few": "سنوات",
+    "years_many": "سنة",
+    "years_other": "سنوات",
+    "sec_zero": "{{count}} ثانية",
+    "sec_one": "ثانية واحدة",
+    "sec_two": "ثانيتان",
+    "sec_few": "{{count}} ثوانٍ",
+    "sec_many": "{{count}} ثانية",
+    "sec_other": "{{count}} ثانية",
+    "min_zero": "{{count}} دقيقة",
+    "min_one": "دقيقة واحدة",
+    "min_two": "دقيقتان",
+    "min_few": "{{count}} دقائق",
+    "min_many": "{{count}} دقيقة",
+    "min_other": "{{count}} دقيقة",
+    "hour_zero": "{{count}} ساعة",
+    "hour_one": "ساعة واحدة",
+    "hour_two": "ساعتان",
+    "hour_few": "{{count}} ساعات",
+    "hour_many": "{{count}} ساعة",
+    "hour_other": "{{count}} ساعة",
+    "yearShort": "{{count}} سنة",
+    "monthShort": "{{count}} شهر",
+    "weekShort": "{{count}} أسبوع",
+    "dayShort": "{{count}} ي",
+    "hourShort": "{{count}} س",
+    "minShort": "{{count}} د",
+    "secShort": "{{count}} ث"
+  }
+}
